@@ -48,7 +48,16 @@ Weather Details
 2. Open the project folder.
 3. Open "index.html" in your browser.
 4. Enter a city name and click Search.
+## 📸 Project Screenshots
 
+### Main Dashboard
+![Main Dashboard](screenshot/main%20page%20of%20weather-details.jpg)
+
+### Weather Details
+![Weather Details](screenshot/weather-details.jpeg)
+
+### Delhi Weather
+![Delhi Weather](screenshot/delhi%20weather.jpeg)
 💜 Made With Love
 
 Created as a Data Handling Project.
